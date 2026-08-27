@@ -7,8 +7,8 @@ export default defineConfig({
   plugins: [
     react(),
     tailwindcss(),
-    base '/Contact-List/',
   ],
+  base: '/Contact-List/',
   resolve: {
     alias: {
       "@": path.resolve(__dirname, "./src"),
